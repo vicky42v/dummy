@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+/src/
+build/
+frontend/build/
+frontend/build-*/
+backend/build/
+backend/.gradle/
+
+# Runtime files
+*.log
+backend/uploads/
+
+# Local IDE/editor files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment overrides
+.env
+.env.local
+.env.*.local

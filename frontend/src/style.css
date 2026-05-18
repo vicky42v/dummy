@@ -1,0 +1,19 @@
+﻿body {
+  background: #f6f7fb;
+}
+
+.page-title {
+  margin-bottom: 20px;
+}
+
+.card {
+  border-radius: 8px;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.status-badge {
+  font-size: 14px;
+}
